@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Karim069/Basic-Auth-React-Page/static/css/main.ff146806.css",
+    "main.js": "/Karim069/Basic-Auth-React-Page/static/js/main.83093970.js",
+    "static/js/453.bc78a7ae.chunk.js": "/Karim069/Basic-Auth-React-Page/static/js/453.bc78a7ae.chunk.js",
+    "index.html": "/Karim069/Basic-Auth-React-Page/index.html",
+    "main.ff146806.css.map": "/Karim069/Basic-Auth-React-Page/static/css/main.ff146806.css.map",
+    "main.83093970.js.map": "/Karim069/Basic-Auth-React-Page/static/js/main.83093970.js.map",
+    "453.bc78a7ae.chunk.js.map": "/Karim069/Basic-Auth-React-Page/static/js/453.bc78a7ae.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff146806.css",
+    "static/js/main.83093970.js"
+  ]
+}
